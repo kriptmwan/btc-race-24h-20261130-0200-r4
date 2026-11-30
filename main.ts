@@ -32,7 +32,7 @@ const HARD_STOP = 0.008; // -0.80% from entry
 const TRAIL_LOOSE = 0.009; // 0.90% from the running peak
 const TRAIL_TIGHT = 0.007; // 0.70% once up 1.5%
 const ARM_GAIN = 0.015; // tighten the trail once +1.5%
-const MAX_HOLD = 460; // bars (~7.7h)
+const MAX_HOLD = 480; // bars (~8h)
 const COOLDOWN = 90; // bars after an exit before re-entering
 const MAX_SLIPPAGE_BPS = 100;
 
